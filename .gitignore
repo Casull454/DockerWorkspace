@@ -1,0 +1,17 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets/
+
+# Persistent container data
+**/data/
+**/volumes/
+**/backups/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*~
